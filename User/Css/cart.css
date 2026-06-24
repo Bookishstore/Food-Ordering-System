@@ -1,0 +1,114 @@
+body {
+    background-color: rgb(248, 243, 243);
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.viewfood {
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(220, 220, 220);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.viewfood h3 {
+    font-size: 15px;
+    flex: auto;
+}
+
+p {
+    margin: 8px;
+}
+
+.vaucher {
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid rgb(221, 221, 221);
+}
+
+.vaucher input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid rgb(200, 200, 200);
+}
+
+
+.vaucher button {
+    padding: 8px;
+    border: none;
+    background-color: rgb(40, 167, 69);
+    color: rgb(255, 255, 255);
+    border-radius: 4px;
+}
+
+.vaucher button:hover {
+    background-color: rgb(33, 136, 56);
+}
+
+.btn {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    background-color: rgb(0, 123, 255);
+    color: rgb(255, 255, 255);
+}
+
+.btn:hover {
+    background-color: rgb(0, 86, 179);
+}
+
+
+#links{
+    width: 95%;
+    height: 60px;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 15px;
+    padding: 0px 20px;
+    z-index: 1000;
+
+}
+
+#links a {
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+
+}
+
+#links a:hover {
+    background-color: #f2f2f2;
+    color: #000;
+}
+
+
+#links a.logout {
+    margin-left: auto;
+    background-color: #ff4d4d;
+    color: white;
+}
+
+#links a.logout:hover {
+    background-color: #ff1a1a;
+}
